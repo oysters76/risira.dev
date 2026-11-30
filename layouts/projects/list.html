@@ -1,0 +1,19 @@
+{{ define "main" }}
+<div class="container" role="main">
+  {{ .Content }}
+
+  <div class="posts-list">
+    {{ range .Pages }}
+      <article class="post-preview">
+        <h2 class="post-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <div class="post-entry">
+          <p>{{ .Params.description }}</p>
+          <p class="project-meta">
+            {{ .Params.language }}{{ with .Params.status }}<span class="sep"> · </span>{{ . }}{{ end }}{{ with .Params.github }}<span class="sep"> · </span><a href="{{ . }}" target="_blank" rel="noopener noreferrer">GitHub</a>{{ end }}
+          </p>
+        </div>
+      </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

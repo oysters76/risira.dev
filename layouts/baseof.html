@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Locale }}">
+    {{- partial "head.html" . -}}
+<body>
+<script>
+(function () {
+  var saved = localStorage.getItem('theme');
+  var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  if (dark) document.body.classList.add('latex-dark');
+})();
+</script>
+        {{- partial "header.html" . -}}
+        <div id="content">
+        {{- block "main" . }}{{- end }}
+        </div>
+        {{- partial "footer.html" . -}}
+        <script src="{{ "js/theme.js" | relURL }}"></script>
+</body>
+</html>

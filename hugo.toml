@@ -1,0 +1,70 @@
+baseURL = "https://risira.dev/"
+title = "risira.dev"
+theme = "HugoTeX"
+locale = "en-US"
+DefaultContentLanguage = "en"
+enableInlineShortcodes = true
+footnoteReturnLinkContents = "^"
+
+[pagination]
+  pagerSize = 5
+
+[Params]
+  description = "Rust, Python, math — written down."
+  mainSections = ["posts"]
+  twittercard = true
+  opengraph = true
+  PoweredBy = true
+
+  [Params.Author]
+    name = "Risira Nissanka"
+    abstract = "I'm Risira. I write Rust and Python, contribute to open source, and stream on Twitch."
+
+  [Params.Favicon]
+    svg = "/favicon.svg"
+    png = "/favicon.png"
+    ico = "/favicon.ico"
+
+  [Params.Plausible]
+    # Fill in your Plausible site domain after buying risira.dev and creating a site.
+    # Example: domain = "risira.dev"
+    domain = ""
+    src = "https://plausible.io/js/script.js"
+
+  [[Params.nav]]
+    name = "Home"
+    url = "/"
+
+  [[Params.nav]]
+    name = "Blog"
+    url = "/posts/"
+
+  [[Params.nav]]
+    name = "Projects"
+    url = "/projects/"
+
+  [[Params.nav]]
+    name = "Streaming"
+    url = "/streaming/"
+
+  [[Params.nav]]
+    name = "About"
+    url = "/about/"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          inline = [['$', '$']]
+          block = [['$$', '$$']]
+  [markup.highlight]
+    style = "paraiso-dark"

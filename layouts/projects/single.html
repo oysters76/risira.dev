@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="container" role="main">
+  <article class="article">
+    {{ with .Params.description }}
+      <p><em>{{ . }}</em></p>
+    {{ end }}
+    <ul>
+      {{ with .Params.language }}<li><strong>Language:</strong> {{ . }}</li>{{ end }}
+      {{ with .Params.status }}<li><strong>Status:</strong> {{ . }}</li>{{ end }}
+      {{ with .Params.github }}<li><strong>Repository:</strong> <a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ . }}</a></li>{{ end }}
+    </ul>
+    {{ .Content }}
+  </article>
+</div>
+{{ end }}

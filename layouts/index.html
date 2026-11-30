@@ -1,0 +1,23 @@
+{{ define "main" }}
+<div class="container" role="main">
+  {{ .Content }}
+
+  <div class="posts-list">
+    {{ $pag := .Paginate (where site.RegularPages "Type" "in" site.Params.mainSections) }}
+    {{ range $pag.Pages }}
+      {{ partial "preview.html" . }}
+    {{ end }}
+  </div>
+
+  {{ if or $pag.HasPrev $pag.HasNext }}
+  <ul class="pager">
+    {{ if $pag.HasPrev }}
+      <li class="previous"><a href="{{ $pag.Prev.URL }}">&larr; Newer</a></li>
+    {{ end }}
+    {{ if $pag.HasNext }}
+      <li class="next"><a href="{{ $pag.Next.URL }}">Older &rarr;</a></li>
+    {{ end }}
+  </ul>
+  {{ end }}
+</div>
+{{ end }}
