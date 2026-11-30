@@ -1,4 +1,4 @@
-# mog the blog
+# risira.dev
 
 > risira.dev — the blog that mogs. Rust, Python, and math, documented with zero regard for the borrow checker's feelings.
 
