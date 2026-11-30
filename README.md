@@ -1,10 +1,12 @@
 # risira.dev
 
-Personal site and blog of **Risira Nissanka** — Rust, Python, math, and streaming. Built with [Hugo](https://gohugo.io) using the [HugoTeX](https://github.com/kaisugi/HugoTeX) theme.
+> The corner of the internet where Risira Nissanka writes about Rust, Python, and math until the borrow checker finally goes home for the night.
 
-## Local development
+A [Hugo](https://gohugo.io) site wearing the [HugoTeX](https://github.com/kaisugi/HugoTeX) theme like a tuxedo at a beach party.
 
-Requires [Hugo](https://gohugo.io/installation/) (the deploy workflow pins `0.170.1`).
+## Run it locally
+
+You'll need [Hugo](https://gohugo.io/installation/). The deploy pipeline pins `0.170.1`, because "works on my machine" is not a build strategy.
 
 ```sh
 git clone --recurse-submodules git@github.com:oysters76/risira.dev.git
@@ -12,16 +14,20 @@ cd risira.dev
 hugo server -D
 ```
 
-Open <http://localhost:1313>.
+Then squint at <http://localhost:1313>. Changes hot-reload faster than you can say "segfault".
 
-## Building
+## Build
 
 ```sh
 hugo --minify
 ```
 
-Output lands in `public/`.
+Out comes `public/`, fully baked and minified. It's a build artifact, not a lifestyle — gitignored, as nature intended.
 
-## Deploying
+## Deploy
 
-Pushing to `main` triggers `.github/workflows/hugo.yaml`, which builds the site and deploys it to GitHub Pages at <https://risira.dev/>.
+Push to `main` and [`.github/workflows/hugo.yaml`](.github/workflows/hugo.yaml) springs into action, builds the thing, and flings it onto GitHub Pages at <https://risira.dev/>. No manual steps. No ritual sacrifice. Mostly.
+
+## Fine print
+
+All opinions are free-range. Side effects may include: an urge to rewrite everything in Rust, and a sudden distrust of garbage collectors.
