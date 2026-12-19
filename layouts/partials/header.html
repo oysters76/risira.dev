@@ -28,13 +28,7 @@
           {{ if and (not .Params.hideHeaderMeta) (not .IsHome) }}
           {{ with $author }}
             <p class="author">
-              {{- if $.IsHome -}}
-                <a href="{{ "about/" | relURL }}">{{ . }}</a>
-              {{- else -}}
-                <a href="{{ "about/" | relURL }}">{{ . }}</a> at <a href="{{ "/" | relURL }}">{{ $.Site.Title }}</a>
-              {{- end -}}
               {{- if $.IsPage -}}
-                <br>
                 {{- $lastmod := $.Lastmod.Format ($.Site.Params.dateformat | default "Jan 2, 2006") -}}
                 {{- $pubdate := $.PublishDate.Format ($.Site.Params.dateformat | default "Jan 2, 2006") -}}
                 {{ $pubdate }}{{ if ne $lastmod $pubdate }} ({{ $lastmod }}){{ end }}
