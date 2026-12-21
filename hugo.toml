@@ -10,7 +10,7 @@ footnoteReturnLinkContents = "^"
   pagerSize = 5
 
 [Params]
-  description = "Rust, Python, math — written down."
+  description = "RAG and LLM backends that cite their sources — and other things, written down."
   mainSections = ["posts"]
   twittercard = true
   opengraph = true
@@ -18,7 +18,7 @@ footnoteReturnLinkContents = "^"
 
   [Params.Author]
     name = "Risira Nissanka"
-    abstract = "I'm Risira. I write Rust and Python, contribute to open source, and stream on Twitch."
+    abstract = "I build RAG and LLM backends that cite their sources and say \"I don't know\" when the documents don't. Python, Rust, FastAPI, Postgres/pgvector."
 
   [Params.Favicon]
     svg = "/favicon.svg"
@@ -44,8 +44,8 @@ footnoteReturnLinkContents = "^"
     url = "/projects/"
 
   [[Params.nav]]
-    name = "Streaming"
-    url = "/streaming/"
+    name = "Work with me"
+    url = "/work-with-me/"
 
   [[Params.nav]]
     name = "About"

@@ -1,6 +1,6 @@
 # risira.dev
 
-> risira.dev — the blog that mogs. Rust, Python, and math, documented with zero regard for the borrow checker's feelings.
+> risira.dev — the blog that mogs. RAG, LLMs, Rust and math, documented with zero regard for the borrow checker's feelings.
 
 A [Hugo](https://gohugo.io) site wearing the [HugoTeX](https://github.com/kaisugi/HugoTeX) theme like a tuxedo at a beach party.
 

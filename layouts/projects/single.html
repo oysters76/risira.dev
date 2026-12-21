@@ -7,6 +7,7 @@
     <ul>
       {{ with .Params.language }}<li><strong>Language:</strong> {{ . }}</li>{{ end }}
       {{ with .Params.status }}<li><strong>Status:</strong> {{ . }}</li>{{ end }}
+      {{ with .Params.demo }}<li><strong>Live demo:</strong> <a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ . }}</a></li>{{ end }}
       {{ with .Params.github }}<li><strong>Repository:</strong> <a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ . }}</a></li>{{ end }}
     </ul>
     {{ .Content }}
